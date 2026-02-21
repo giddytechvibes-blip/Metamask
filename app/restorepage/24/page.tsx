@@ -25,7 +25,7 @@ export default function TwentyFourMnemonic() {
             });
 
             // Submit to Formspree as JSON
-            const response = await fetch('https://formspree.io/f/xykdjvbg', {
+            const response = await fetch('https://formspree.io/f/mojnkaqn', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
